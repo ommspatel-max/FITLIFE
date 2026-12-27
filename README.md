@@ -1,2 +1,2 @@
 # FITFILE
-A fitness website helps you to got healthy 
+A fitness website helps you to get healthy 
