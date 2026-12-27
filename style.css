@@ -1,0 +1,275 @@
+
+/* ==============================
+   FITLIFE - GLOBAL DESIGN
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f1;
+    color: #26382e;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background-color: #173f35;
+    color: white;
+    padding: 25px 8%;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #d5e7dc;
+}
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b6e2c3;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 84%;
+    max-width: 1200px;
+    margin: 35px auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4 {
+    color: #205744;
+    margin-bottom: 12px;
+}
+
+main > h1 {
+    font-size: 34px;
+}
+
+h2 {
+    margin-top: 25px;
+    font-size: 25px;
+}
+
+h3 {
+    margin-top: 18px;
+    font-size: 20px;
+}
+
+/* PARAGRAPHS */
+
+p {
+    margin-bottom: 15px;
+}
+
+/* SECTIONS AND CARDS */
+
+section {
+    margin: 30px 0;
+}
+
+article {
+    background-color: #f4f8f4;
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 10px;
+    border-left: 5px solid #43866b;
+}
+
+/* LISTS */
+
+ul, ol {
+    margin: 12px 0 20px 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* LINKS */
+
+a {
+    color: #277451;
+}
+
+main a:hover {
+    color: #173f35;
+}
+
+/* FORMS */
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #cbd8ce;
+    border-radius: 6px;
+    margin: 8px 0;
+    max-width: 100%;
+}
+
+/* BUTTONS */
+
+button {
+    background-color: #276b50;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #173f35;
+}
+
+/* DIVIDERS */
+
+hr {
+    border: none;
+    border-top: 1px solid #dce7de;
+    margin: 25px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #173f35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 10px 5px 0;
+    }
+
+    main {
+        width: 94%;
+        padding: 20px;
+    }
+
+    main > h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+
+/* ==============================
+   FITLIFE WELCOME PAGE
+================================ */
+
+body:has(.welcome-page) {
+    background-color: #173f35;
+}
+
+.welcome-page {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 25px;
+    background-color: #173f35;
+    color: white;
+    border-radius: 15px;
+}
+
+.welcome-page h1 {
+    color: white;
+    font-size: clamp(38px, 7vw, 76px);
+    line-height: 1.15;
+    max-width: 850px;
+    margin: 25px auto;
+}
+
+.welcome-page h2 {
+    color: #c5e5d0;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.welcome-page p {
+    color: #e0eee5;
+    max-width: 650px;
+    font-size: 17px;
+    margin: 12px auto;
+}
+
+.welcome-label {
+    letter-spacing: 5px;
+    font-weight: bold;
+    color: #b5d8c0;
+    font-size: 13px;
+}
+
+.welcome-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 16px 38px;
+    background-color: #d6e9c6;
+    color: #173f35;
+    text-decoration: none;
+    border-radius: 40px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.welcome-button:hover {
+    background-color: white;
+    color: #173f35;
+}
+
+.welcome-tagline {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 30px 10px;
+    text-align: center;
+    color: #d6e9c6;
+    letter-spacing: 2px;
+    font-weight: bold;
+}

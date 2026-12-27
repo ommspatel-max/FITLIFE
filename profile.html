@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITLIFE | Create Your Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>FITLIFE</h1>
+        <p>Your Personal Health & Wellness Assistant</p>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="profile.html">My Profile</a> |
+            <a href="workouts.html">Workouts</a> |
+            <a href="nutrition.html">Nutrition</a> |
+            <a href="wellness.html">Wellness</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- PROFILE INTRODUCTION -->
+    <main>
+
+        <section>
+            <h2>Create Your Personal Profile</h2>
+
+            <p>
+                Welcome to FITLIFE! Tell us a little about yourself
+                so you can explore health and wellness information
+                that matches your interests.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- PERSONAL INFORMATION -->
+        <section>
+
+            <h2>1. Personal Information</h2>
+
+            <form>
+
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname"
+                    placeholder="Enter your full name" required>
+                <br><br>
+
+                <label for="age">Age:</label><br>
+                <input type="number" id="age" name="age"
+                    min="1" max="120" placeholder="Enter your age" required>
+                <br><br>
+
+                <label for="email">Email Address (Optional):</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email">
+                <br><br>
+
+                <label for="city">City (Optional):</label><br>
+                <input type="text" id="city" name="city"
+                    placeholder="Enter your city">
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- LIFESTYLE INFORMATION -->
+        <section>
+
+            <h2>2. Your Lifestyle</h2>
+
+            <label for="activity">How would you describe your daily activity?</label>
+            <br>
+
+            <select id="activity" name="activity">
+                <option value="">Select your activity level</option>
+                <option value="low">Mostly sitting</option>
+                <option value="moderate">Some daily movement</option>
+                <option value="active">Active throughout the day</option>
+                <option value="varied">It varies from day to day</option>
+            </select>
+
+            <br><br>
+
+            <label for="sleep">How many hours do you usually sleep?</label>
+            <br>
+
+            <select id="sleep" name="sleep">
+                <option value="">Select sleep duration</option>
+                <option value="less5">Less than 5 hours</option>
+                <option value="5-7">5–7 hours</option>
+                <option value="7-9">7–9 hours</option>
+                <option value="more9">More than 9 hours</option>
+            </select>
+
+            <br><br>
+
+            <label for="exercise">How often do you enjoy physical activity?</label>
+            <br>
+
+            <select id="exercise" name="exercise">
+                <option value="">Select frequency</option>
+                <option value="daily">Daily</option>
+                <option value="few">A few times a week</option>
+                <option value="sometimes">Occasionally</option>
+                <option value="beginner">I am just getting started</option>
+            </select>
+
+        </section>
+
+        <hr>
+
+        <!-- HEALTH AND FITNESS GOALS -->
+        <section>
+
+            <h2>3. Your Wellness Goals</h2>
+
+            <p>What would you like to focus on? Select all that apply.</p>
+
+            <input type="checkbox" id="fitness" name="goals" value="fitness">
+            <label for="fitness">Improve general fitness</label>
+            <br><br>
+
+            <input type="checkbox" id="flexibility" name="goals" value="flexibility">
+            <label for="flexibility">Improve flexibility</label>
+            <br><br>
+
+            <input type="checkbox" id="nutrition" name="goals" value="nutrition">
+            <label for="nutrition">Develop healthy eating habits</label>
+            <br><br>
+
+            <input type="checkbox" id="sleepgoal" name="goals" value="sleep">
+            <label for="sleepgoal">Improve sleep habits</label>
+            <br><br>
+
+            <input type="checkbox" id="stress" name="goals" value="relaxation">
+            <label for="stress">Improve relaxation and manage stress</label>
+            <br><br>
+
+            <input type="checkbox" id="energy" name="goals" value="energy">
+            <label for="energy">Build a more active daily routine</label>
+
+        </section>
+
+        <hr>
+
+        <!-- FOOD PREFERENCES -->
+        <section>
+
+            <h2>4. Food Preferences</h2>
+
+            <label for="food">What type of food do you prefer?</label>
+            <br>
+
+            <select id="food" name="food">
+                <option value="">Select food preference</option>
+                <option value="vegetarian">Vegetarian</option>
+                <option value="nonvegetarian">Non-Vegetarian</option>
+                <option value="vegan">Vegan</option>
+                <option value="eggetarian">Eggetarian</option>
+                <option value="other">Other</option>
+            </select>
+
+            <br><br>
+
+            <label for="allergies">Food allergies or dietary restrictions (Optional):</label>
+            <br>
+
+            <textarea id="allergies" name="allergies"
+                rows="4" cols="40"
+                placeholder="Mention any food restrictions you want us to consider"></textarea>
+
+        </section>
+
+        <hr>
+
+        <!-- EXERCISE PREFERENCES -->
+        <section>
+
+            <h2>5. Exercise Preferences</h2>
+
+            <p>Which activities interest you?</p>
+
+            <input type="checkbox" id="walking" name="activities" value="walking">
+            <label for="walking">Walking</label>
+            <br><br>
+
+            <input type="checkbox" id="yoga" name="activities" value="yoga">
+            <label for="yoga">Yoga</label>
+            <br><br>
+
+            <input type="checkbox" id="cycling" name="activities" value="cycling">
+            <label for="cycling">Cycling</label>
+            <br><br>
+
+            <input type="checkbox" id="gym" name="activities" value="gym">
+            <label for="gym">Gym and strength activities</label>
+            <br><br>
+
+            <input type="checkbox" id="sports" name="activities" value="sports">
+            <label for="sports">Sports</label>
+            <br><br>
+
+            <input type="checkbox" id="stretching" name="activities" value="stretching">
+            <label for="stretching">Stretching</label>
+
+        </section>
+
+        <hr>
+
+        <!-- DAILY SCHEDULE -->
+        <section>
+
+            <h2>6. Daily Schedule</h2>
+
+            <label for="time">How much time can you comfortably dedicate to wellness activities?</label>
+            <br>
+
+            <select id="time" name="time">
+                <option value="">Select available time</option>
+                <option value="15">Up to 15 minutes</option>
+                <option value="30">15–30 minutes</option>
+                <option value="45">30–45 minutes</option>
+                <option value="60">More than 45 minutes</option>
+                <option value="flexible">It varies</option>
+            </select>
+
+        </section>
+
+        <hr>
+
+        <!-- ADDITIONAL INFORMATION -->
+        <section>
+
+            <h2>7. Anything Else?</h2>
+
+            <label for="message">
+                Tell us about your preferences or what you would like
+                to explore on FITLIFE:
+            </label>
+            <br><br>
+
+            <textarea id="message" name="message"
+                rows="5" cols="50"
+                placeholder="Write something here..."></textarea>
+
+        </section>
+
+        <hr>
+
+        <!-- SUBMIT BUTTON -->
+        <section>
+
+            <h2>You're Almost Ready!</h2>
+
+            <p>
+                Review your information before continuing.
+                You can skip optional questions.
+            </p>
+
+            <button type="button"
+                onclick="window.location.href='goals.html'">
+                Continue to Next Step
+            </button>
+
+            <br><br>
+
+            <a href="index.html">Back to Home</a>
+
+        </section>
+
+        </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>FITLIFE</h3>
+
+        <p>Move Better. Eat Better. Live Better.</p>
+
+        <p>Your health, your journey, your lifestyle.</p>
+
+        <p>© 2026 FITLIFE. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

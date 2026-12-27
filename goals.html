@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITLIFE | Wellness Goals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>FITLIFE</h1>
+        <p>Your Personal Health & Wellness Assistant</p>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="profile.html">My Profile</a> |
+            <a href="goals.html">My Goals</a> |
+            <a href="workouts.html">Workouts</a> |
+            <a href="nutrition.html">Nutrition</a> |
+            <a href="wellness.html">Wellness</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- INTRODUCTION -->
+        <section>
+            <h2>Discover Your Wellness Goals</h2>
+
+            <p>
+                Everyone has a different definition of a healthy lifestyle.
+                Tell us what matters most to you.
+            </p>
+
+            <p>
+                Your answers will help you explore relevant health,
+                fitness and wellness information.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- SECTION 1 -->
+        <section>
+
+            <h2>1. What Is Your Main Goal?</h2>
+
+            <p>Select the areas you want to focus on.</p>
+
+            <input type="checkbox" id="general" name="main_goal" value="general">
+            <label for="general">Improve overall health</label>
+            <br><br>
+
+            <input type="checkbox" id="fitness" name="main_goal" value="fitness">
+            <label for="fitness">Improve physical fitness</label>
+            <br><br>
+
+            <input type="checkbox" id="strength" name="main_goal" value="strength">
+            <label for="strength">Build strength</label>
+            <br><br>
+
+            <input type="checkbox" id="flexibility" name="main_goal" value="flexibility">
+            <label for="flexibility">Improve flexibility</label>
+            <br><br>
+
+            <input type="checkbox" id="nutrition" name="main_goal" value="nutrition">
+            <label for="nutrition">Develop healthy eating habits</label>
+            <br><br>
+
+            <input type="checkbox" id="mental" name="main_goal" value="mental">
+            <label for="mental">Improve mental wellness and relaxation</label>
+            <br><br>
+
+            <input type="checkbox" id="sleep" name="main_goal" value="sleep">
+            <label for="sleep">Improve sleep quality</label>
+
+        </section>
+
+        <hr>
+
+        <!-- SECTION 2 -->
+        <section>
+
+            <h2>2. Your Preferred Fitness Activities</h2>
+
+            <p>Which activities would you enjoy?</p>
+
+            <input type="checkbox" id="walking" name="fitness_activity" value="walking">
+            <label for="walking">Walking</label>
+            <br><br>
+
+            <input type="checkbox" id="running" name="fitness_activity" value="running">
+            <label for="running">Running</label>
+            <br><br>
+
+            <input type="checkbox" id="yoga" name="fitness_activity" value="yoga">
+            <label for="yoga">Yoga</label>
+            <br><br>
+
+            <input type="checkbox" id="cycling" name="fitness_activity" value="cycling">
+            <label for="cycling">Cycling</label>
+            <br><br>
+
+            <input type="checkbox" id="gym" name="fitness_activity" value="gym">
+            <label for="gym">Gym and strength training</label>
+            <br><br>
+
+            <input type="checkbox" id="sports" name="fitness_activity" value="sports">
+            <label for="sports">Sports and outdoor activities</label>
+            <br><br>
+
+            <input type="checkbox" id="stretching" name="fitness_activity" value="stretching">
+            <label for="stretching">Stretching and mobility</label>
+
+        </section>
+
+        <hr>
+
+        <!-- SECTION 3 -->
+        <section>
+
+            <h2>3. Your Nutrition Preferences</h2>
+
+            <p>What would you like to improve?</p>
+
+            <input type="checkbox" id="balanced" name="nutrition_goal" value="balanced">
+            <label for="balanced">Eat more balanced meals</label>
+            <br><br>
+
+            <input type="checkbox" id="fruits" name="nutrition_goal" value="fruits">
+            <label for="fruits">Include more fruits and vegetables</label>
+            <br><br>
+
+            <input type="checkbox" id="protein" name="nutrition_goal" value="protein">
+            <label for="protein">Learn about protein-rich foods</label>
+            <br><br>
+
+            <input type="checkbox" id="homefood" name="nutrition_goal" value="homefood">
+            <label for="homefood">Explore healthy homemade recipes</label>
+            <br><br>
+
+            <input type="checkbox" id="hydration" name="nutrition_goal" value="hydration">
+            <label for="hydration">Improve hydration habits</label>
+
+        </section>
+
+        <hr>
+
+        <!-- SECTION 4 -->
+        <section>
+
+            <h2>4. Your Daily Routine</h2>
+
+            <label for="wake">What time do you usually wake up?</label>
+            <br>
+
+            <input type="time" id="wake" name="wake">
+            <br><br>
+
+            <label for="bed">What time do you usually go to bed?</label>
+            <br>
+
+            <input type="time" id="bed" name="bed">
+            <br><br>
+
+            <label for="routine">How would you describe your daily routine?</label>
+            <br>
+
+            <select id="routine" name="routine">
+                <option value="">Select your routine</option>
+                <option value="student">Student</option>
+                <option value="working">Working professional</option>
+                <option value="homemaker">Homemaker</option>
+                <option value="retired">Retired</option>
+                <option value="other">Other</option>
+            </select>
+
+        </section>
+
+        <hr>
+
+        <!-- SECTION 5 -->
+        <section>
+
+            <h2>5. Your Wellness Interests</h2>
+
+            <p>Choose the topics you would like to explore.</p>
+
+            <input type="checkbox" id="meditation" name="wellness" value="meditation">
+            <label for="meditation">Meditation</label>
+            <br><br>
+
+            <input type="checkbox" id="stress" name="wellness" value="stress">
+            <label for="stress">Stress management</label>
+            <br><br>
+
+            <input type="checkbox" id="sleep_habit" name="wellness" value="sleep">
+            <label for="sleep_habit">Better sleep habits</label>
+            <br><br>
+
+            <input type="checkbox" id="relaxation" name="wellness" value="relaxation">
+            <label for="relaxation">Relaxation techniques</label>
+            <br><br>
+
+            <input type="checkbox" id="mindfulness" name="wellness" value="mindfulness">
+            <label for="mindfulness">Mindfulness</label>
+
+        </section>
+
+        <hr>
+
+        <!-- SECTION 6 -->
+        <section>
+
+            <h2>6. Additional Preferences</h2>
+
+            <label for="other">Is there anything else you want FITLIFE to know?</label>
+            <br><br>
+
+            <textarea id="other" name="other"
+                rows="5" cols="50"
+                placeholder="Share your interests and preferences..."></textarea>
+
+        </section>
+
+        <hr>
+
+        <!-- NAVIGATION -->
+        <section>
+
+            <h2>You're Ready to Explore FITLIFE!</h2>
+
+            <p>
+                Thank you for sharing your wellness preferences.
+                Let's explore your personal wellness dashboard.
+            </p>
+
+            <a href="profile.html">Go Back</a>
+
+            <br><br>
+
+            <button type="button"
+                onclick="window.location.href='dashboard.html'">
+                Continue to Dashboard
+            </button>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>FITLIFE</h3>
+
+        <p>Move Better. Eat Better. Live Better.</p>
+
+        <p>© 2026 FITLIFE. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
